@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax quota",
+    "description": "Shows the MiniMax coding plan quota under the composer: the used share of the rolling 5-hour window and of the weekly window. Click the pill for the bars, the reset countdowns, and a Refresh button; it also refreshes every 5 minutes. It appears only while the session's model is a MiniMax model, and only once the composer is shown — an empty new-session page has no dock. The Host half calls GET https://api.minimaxi.com/v1/token_plan/remains (or api.minimax.io for the international key) with the MiniMax API key from MINIMAX_CN_API_KEY / MINIMAX_API_KEY or the stored credential; the key never reaches the page. Without a key the pill reads MiniMax n/a and the popover says which key to set."
+  }
+}

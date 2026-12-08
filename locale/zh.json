@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax 额度",
+    "description": "在输入框下方显示 MiniMax 编码套餐额度：滚动 5 小时窗口与周窗口的已用百分比。点击胶囊可看进度条、重置倒计时，并可点「刷新」立即重新查询；空闲时每 5 分钟自动刷新一次。仅当会话使用的模型是 MiniMax 模型、且输入框已显示时出现——空白的新会话首页没有该区域。Host 侧用 MINIMAX_CN_API_KEY / MINIMAX_API_KEY 或已存凭证调用 GET https://api.minimaxi.com/v1/token_plan/remains（国际区 key 走 api.minimax.io），密钥不会进入页面。未配置 key 时胶囊显示 MiniMax n/a，浮层里说明该配哪个 key。"
+  }
+}

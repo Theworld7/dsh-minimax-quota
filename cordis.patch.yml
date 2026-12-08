@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-minimax-quota
+      name: 'dsh-minimax-quota'
